@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>R Hari Shankar — Data Scientist II @ Navi</title>
+  <meta name="description" content="R Hari Shankar — Data Scientist II at Navi, IIT Delhi CS. Building ML systems for credit risk, underwriting and LLM-driven decisioning at scale." />
+  <meta name="theme-color" content="#0b0d10" />
+  <meta property="og:title" content="R Hari Shankar — Data Scientist II @ Navi" />
+  <meta property="og:description" content="ML systems for credit risk, underwriting and LLM-driven decisioning at scale." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-row">
+      <a class="brand" href="#top" aria-label="Home">
+        <span class="brand-mark">RH</span>
+        <span class="brand-name">R Hari Shankar</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="container">
+        <p class="eyebrow">Data Scientist II · Navi · IIT Delhi CS</p>
+        <h1 class="hero-title">
+          Building ML systems for <span class="accent">credit risk</span>, <span class="accent">underwriting</span> and <span class="accent">LLM-driven decisioning</span> at scale.
+        </h1>
+        <p class="hero-sub">
+          I design and ship production ML — sequence models, ranking systems, LLM agents — that touch 10M+ users and move real money. Currently at Navi in Bangalore.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="mailto:r.shankar@alumni.iitd.ac.in">Email</a>
+          <a class="btn" href="https://github.com/r-hari-shankar" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/r-hari-shankar/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="assets/resume.pdf" download>Resume (PDF)</a>
+        </div>
+        <ul class="hero-meta" aria-label="Quick facts">
+          <li><span class="dot"></span>Bangalore, India</li>
+          <li><span class="dot"></span>KVPY AIR 2 · JEE AIR 485</li>
+          <li><span class="dot"></span>Navi Hackkar Runner-Up '25</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section reveal" id="about">
+      <div class="container">
+        <h2 class="section-title">About</h2>
+        <div class="prose">
+          <p>
+            I'm a Data Scientist II at <strong>Navi</strong>, working on credit risk, underwriting and decisioning systems for the lending business. Day to day I build sequence-learning models on UPI transactions, LLM-powered data pipelines, and ranking systems that decide who gets a loan, at what price, and how field agents reach them.
+          </p>
+          <p>
+            Before Navi I interned at <strong>Piramal Finance</strong> (credit risk + fraud), <strong>Accenture</strong> (time-series forecasting), and <strong>IIM Ahmedabad</strong> (opinion mining). I graduated from <strong>IIT Delhi</strong> in 2023 with a B.Tech in Computer Science (8.3 CGPA) and a Minor in Entrepreneurship (9.2 CGPA).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section reveal" id="experience">
+      <div class="container">
+        <h2 class="section-title">Experience</h2>
+        <ol class="timeline">
+          <li class="timeline-item">
+            <div class="timeline-head">
+              <h3>Data Scientist II · <span class="muted">Navi Limited</span></h3>
+              <span class="when">Jan 2025 – Present · Bangalore</span>
+            </div>
+            <ul class="bullets">
+              <li>Built Navi's <strong>Prospect Flow</strong> from the ground up — engineered 2000+ features across UPI, location, transactional embeddings and risk buckets to enable loans to high-propensity, new-to-credit customers; shipped risk, underwriting and loan-amount-prediction models powering personalised offers.</li>
+              <li>Led production deployment of a <strong>UPI transaction underwriting model</strong> covering ~10M users using <em>CoLES</em> and <em>FATA-Trans</em> sequence-learning architectures — <strong>+2pp AUC</strong> over baseline.</li>
+              <li>Designed an <strong>LLM-driven address intelligence framework</strong> on GPT-4.1 Mini that clusters fragmented address inputs into structured meta-addresses — <strong>90% match rate</strong> with human annotators.</li>
+              <li>Built a <strong>Top-5 Address Prioritisation</strong> ranking system using XGBoost, XGBRanker and LambdaMART with engineered location, field-feedback and profile features — <strong>+4pp lift</strong> in customer field contactability.</li>
+              <li>Shipped an ML-driven <strong>visit planning &amp; agent allocation system</strong> validated via A/B across 5 metros and scaled pan-India — <strong>+6pp lift</strong> in field contactability.</li>
+            </ul>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-head">
+              <h3>Data Scientist I · <span class="muted">Navi Limited</span></h3>
+              <span class="when">Jul 2023 – Dec 2024 · Bangalore</span>
+            </div>
+            <ul class="bullets">
+              <li>Designed the <strong>DREAM</strong> pipeline — Daily Retraining, Evaluation, Analysis &amp; Monitoring — across multiple cohorts to mitigate model drift.</li>
+              <li>Built credit risk &amp; pricing models using XGBoost, LightGBM, Siamese Networks, ensembles and Word2Vec encoders — drove a <strong>₹2000 Cr</strong> increase in approved customers for the PL business.</li>
+              <li>Built an <strong>Autonomous Credit Engine</strong> on boosting + Particle Swarm Optimisation — <strong>+6pp approval rate</strong> and <strong>-2pp bad rate</strong>.</li>
+              <li>Led location-based underwriting by clustering India into grids and generating geo-specific features daily — boosted model performance by <strong>30%</strong>.</li>
+              <li>Built an automated web-based model report generation system to streamline RBI audit and governance.</li>
+            </ul>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-head">
+              <h3>Data Science Intern · <span class="muted">Piramal Finance</span></h3>
+              <span class="when">May – Jul 2022 · Mumbai</span>
+            </div>
+            <ul class="bullets">
+              <li>Built and deployed a Python risk-score module (300–900) on AWS based on default rates.</li>
+              <li>Random Forest / XGBoost / LightGBM classifiers for fraud detection — <strong>97% recall</strong>.</li>
+              <li>Cascaded DNN + CNN + ANN model for deception &amp; sentiment detection from video.</li>
+            </ul>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-head">
+              <h3>Data Science Intern · <span class="muted">Accenture India</span></h3>
+              <span class="when">Nov 2021 – Jan 2022 · Gurgaon</span>
+            </div>
+            <ul class="bullets">
+              <li>Automated data collection with BeautifulSoup + cron for live datasets.</li>
+              <li>Optimised time-series predictions using LSTM, AutoReg and ARIMA — <strong>85–92% test accuracy</strong>.</li>
+            </ul>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-head">
+              <h3>Research Intern · <span class="muted">IIM Ahmedabad · Prof Pankaj Setia</span></h3>
+              <span class="when">May – Jul 2021</span>
+            </div>
+            <ul class="bullets">
+              <li>Collected large Twitter datasets via Sprinklr; tokenised, lemmatised and cleaned them for analysis.</li>
+              <li>Opinion mining on retailer crisis &amp; IT capabilities using NLTK and TextBlob.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section reveal" id="projects">
+      <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="grid">
+          <article class="card">
+            <header class="card-head">
+              <h3>AI-Driven Credit Decisioning &amp; Loan Requalification Engine</h3>
+              <span class="badge">Runner-Up · Navi Hackkar '25</span>
+            </header>
+            <p>An LLM-driven platform that converts rejected loan applications into disbursals through intelligent underwriting and guided re-verification.</p>
+            <ul class="bullets compact">
+              <li>Multi-agent GPT-4.1 framework — Credit Bureau, Bank and SMS experts each evaluate risk; a meta-LLM aggregates.</li>
+              <li><strong>IGNIS</strong>, in-house ITR + GST parser extracting 250+ financial features.</li>
+              <li><strong>+36 bps approval lift</strong> with stable bad rates — <strong>₹15 Cr</strong> production disbursals.</li>
+            </ul>
+            <div class="chips">
+              <span>GPT-4.1</span><span>Multi-Agent LLMs</span><span>Python</span><span>Credit Risk</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <header class="card-head">
+              <h3>UPI Transaction Underwriting Model</h3>
+              <span class="badge">Production · ~10M users</span>
+            </header>
+            <p>Sequence-learning model on raw UPI transaction streams generating deep behavioural embeddings for underwriting.</p>
+            <ul class="bullets compact">
+              <li>CoLES + FATA-Trans architectures for transaction sequences.</li>
+              <li><strong>+2pp AUC</strong> lift over the tabular baseline.</li>
+            </ul>
+            <div class="chips">
+              <span>PyTorch</span><span>CoLES</span><span>FATA-Trans</span><span>PySpark</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <header class="card-head">
+              <h3>LLM Address Intelligence</h3>
+              <span class="badge">GPT-4.1 Mini</span>
+            </header>
+            <p>Clusters fragmented address inputs into structured meta-addresses, raising data quality for every downstream ML model.</p>
+            <ul class="bullets compact">
+              <li><strong>90% match rate</strong> with human annotators.</li>
+              <li>Improves reliability of geo-features, contactability ranking and visit planning.</li>
+            </ul>
+            <div class="chips">
+              <span>LLMs</span><span>GPT-4.1 Mini</span><span>Clustering</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <header class="card-head">
+              <h3>Shell &amp; Scheduler for a Kernel</h3>
+              <span class="badge">IIT · Prof Sorav Bansal</span>
+            </header>
+            <p>Built a small kernel from scratch with stackless coroutines, fibers and a custom scheduler.</p>
+            <ul class="bullets compact">
+              <li>Stackless coroutines + fibers — functions executed as fiber tasks.</li>
+              <li>Non-preemptive scheduling plus thread-level preemption for multitasking.</li>
+            </ul>
+            <div class="chips">
+              <span>C</span><span>OS</span><span>Concurrency</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <header class="card-head">
+              <h3>Pipelined MIPS Processor Simulator</h3>
+              <span class="badge">IIT · C++</span>
+            </header>
+            <p>Multicore CPU + memory-request manager with DRAM, non-blocking memory and pipelining.</p>
+            <ul class="bullets compact">
+              <li>Pipelined, non-blocking multicore design for higher throughput.</li>
+              <li>Custom Memory Request Manager + DRAM model.</li>
+            </ul>
+            <div class="chips">
+              <span>C++</span><span>Computer Architecture</span>
+              <a class="chip-link" href="https://github.com/r-hari-shankar/Multicore_processor" target="_blank" rel="noopener">GitHub →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <header class="card-head">
+              <h3>Frequent Subgraph Mining</h3>
+              <span class="badge">IIT · Prof Sayan Ranu</span>
+            </header>
+            <p>Benchmarked subgraph and itemset mining algorithms across real graph datasets.</p>
+            <ul class="bullets compact">
+              <li>Compared gSpan, FSG and Gaston — Gaston wins thanks to DFS-based search.</li>
+              <li>Apriori + FP-Tree for itemset mining; PrefixSpan for subsequences.</li>
+            </ul>
+            <div class="chips">
+              <span>Python</span><span>Graph Mining</span><span>Algorithms</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section reveal" id="skills">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+          <div>
+            <h4>Languages</h4>
+            <ul class="tag-list">
+              <li>Python</li><li>C++</li><li>C</li><li>PySpark</li><li>Scala</li><li>SQL</li><li>Java</li><li>SML</li><li>VHDL</li><li>MIPS</li><li>Octave</li>
+            </ul>
+          </div>
+          <div>
+            <h4>ML &amp; Data</h4>
+            <ul class="tag-list">
+              <li>PyTorch</li><li>TensorFlow</li><li>Scikit-learn</li><li>XGBoost</li><li>LightGBM</li><li>CoLES</li><li>FATA-Trans</li><li>Word2Vec</li><li>Siamese Nets</li><li>GPT-4.1 / LLMs</li><li>OpenCV</li><li>Pandas</li><li>NumPy</li><li>SciPy</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Platforms &amp; Tools</h4>
+            <ul class="tag-list">
+              <li>Databricks</li><li>AWS</li><li>Docker</li><li>Kubernetes</li><li>FastAPI</li><li>SpringBoot</li><li>Git</li><li>Tableau</li><li>Snowflake</li><li>LaTeX</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements -->
+    <section class="section reveal" id="achievements">
+      <div class="container">
+        <h2 class="section-title">Achievements</h2>
+        <ul class="achievements">
+          <li><strong>KVPY (SX) — AIR 2</strong>, Department of Science &amp; Technology fellowship · 2018</li>
+          <li><strong>JEE Main — AIR 485</strong> out of ~1.2M candidates · 2019</li>
+          <li><strong>Dhirubhai Ambani Scholarship</strong> for Class XII performance · 2019</li>
+          <li><strong>INSPIRE Intern</strong> — 1 of 200, awarded <em>Most Innovative Idea</em> by IISc Bangalore · 2017</li>
+          <li><strong>Minor in Entrepreneurship</strong>, DMS IIT Delhi — <strong>CG 9.2/10</strong> · 2023</li>
+          <li><strong>Navi Spearhead</strong> &amp; <strong>Navi Comet</strong> awards for business-expansion contributions · 2024</li>
+          <li><strong>Runner-Up · Navi Hackkar Hackathon</strong> — LLM-based underwriting system · 2025</li>
+          <li>Letters of recommendation from <strong>IIM Ahmedabad</strong>, <strong>NYU Stern</strong>, <strong>Accenture</strong> and <strong>Piramal</strong></li>
+          <li>National Science Talent Search Examination — AIR 178 of ~0.5M · 2016</li>
+          <li>Facilitated at <strong>Gunn Gaurav Samman Samaroh</strong> by the MHRD minister for AISSCE performance · 2019</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section reveal" id="education">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+        <ul class="education">
+          <li>
+            <div class="edu-main">
+              <h3>Indian Institute of Technology, Delhi</h3>
+              <p>B.Tech in Computer Science &amp; Engineering · Minor in Entrepreneurship (DMS)</p>
+            </div>
+            <div class="edu-meta">
+              <span>2019 – 2023</span>
+              <span>CGPA 8.3 · Minor CG 9.2</span>
+            </div>
+          </li>
+          <li>
+            <div class="edu-main">
+              <h3>Delhi Public School, Vasant Kunj</h3>
+              <p>AISSCE · Class XII (CBSE)</p>
+            </div>
+            <div class="edu-meta">
+              <span>2019</span>
+              <span>97%</span>
+            </div>
+          </li>
+          <li>
+            <div class="edu-main">
+              <h3>Delhi Public School, Gurgaon</h3>
+              <p>AISSE · Class X (CBSE)</p>
+            </div>
+            <div class="edu-meta">
+              <span>2017</span>
+              <span>10/10</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- More on GitHub -->
+    <section class="section reveal" id="github">
+      <div class="container">
+        <h2 class="section-title">More on GitHub</h2>
+        <p class="muted small">A sample of public repositories — IIT coursework and side projects.</p>
+        <div class="repo-grid">
+          <a class="repo" href="https://github.com/r-hari-shankar/Multicore_processor" target="_blank" rel="noopener">
+            <h4>Multicore_processor</h4>
+            <p>Pipelined multicore MIPS simulator in C++.</p>
+            <span class="lang">C++</span>
+          </a>
+          <a class="repo" href="https://github.com/r-hari-shankar/Traffic_estimation" target="_blank" rel="noopener">
+            <h4>Traffic_estimation</h4>
+            <p>Traffic estimation experiments.</p>
+            <span class="lang">C++</span>
+          </a>
+          <a class="repo" href="https://github.com/r-hari-shankar/COL216" target="_blank" rel="noopener">
+            <h4>COL216</h4>
+            <p>IIT Delhi Computer Architecture assignments.</p>
+            <span class="lang">Assembly</span>
+          </a>
+          <a class="repo" href="https://github.com/r-hari-shankar/COL761-Assignments" target="_blank" rel="noopener">
+            <h4>COL761-Assignments</h4>
+            <p>Data Mining coursework — subgraph &amp; itemset mining.</p>
+            <span class="lang">Python</span>
+          </a>
+          <a class="repo" href="https://github.com/r-hari-shankar/tic-tac-toe" target="_blank" rel="noopener">
+            <h4>tic-tac-toe</h4>
+            <p>Pygame Tic-Tac-Toe — earliest public repo.</p>
+            <span class="lang">Python</span>
+          </a>
+          <a class="repo more" href="https://github.com/r-hari-shankar" target="_blank" rel="noopener">
+            <h4>See all repos →</h4>
+            <p>20 public repositories on GitHub.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section reveal" id="contact">
+      <div class="container contact">
+        <h2 class="section-title">Get in touch</h2>
+        <p>Open to interesting problems in ML, credit, LLMs and decisioning systems. Easiest reach is email.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="mailto:r.shankar@alumni.iitd.ac.in">r.shankar@alumni.iitd.ac.in</a>
+          <a class="btn" href="tel:+919625056034">+91 96250 56034</a>
+          <a class="btn" href="https://github.com/r-hari-shankar" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/r-hari-shankar/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>© <span id="year"></span> R Hari Shankar · Bangalore, India</span>
+      <span class="muted small">Built static — HTML, CSS, a sprinkle of JS.</span>
+    </div>
+  </footer>
+
+  <script src="assets/script.js" defer></script>
+</body>
+</html>
